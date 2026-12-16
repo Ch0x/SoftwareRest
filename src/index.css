@@ -1,0 +1,10 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f2f3f5;
+}
+
+button,
+input {
+    font-family: inherit;
+}

@@ -1,0 +1,183 @@
+
+/* CONTENEDOR PRINCIPAL */
+.cocinero-container {
+    max-width: 1500px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+.cocinero-container > h2 {
+    margin-bottom: 8px;
+    color: #222;
+}
+
+.cocinero-container > p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+/* COLUMNAS */
+.cocina-columnas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    align-items: start;
+}
+
+.cocina-columna {
+    min-height: 350px;
+    padding: 15px;
+    background: #f7f8fa;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+}
+
+/* ENCABEZADOS */
+.columna-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13px 15px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+}
+
+.columna-header h3 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.columna-header span {
+    min-width: 28px;
+    height: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+/* COLORES POR ESTADO */
+.pendiente-header {
+    background: #fff0e5;
+    color: #c45b16;
+}
+
+.pendiente-header span {
+    background: #fbd2b5;
+}
+
+.preparacion-header {
+    background: #fff8dc;
+    color: #a77b00;
+}
+
+.preparacion-header span {
+    background: #f6e6a7;
+}
+
+.listo-header {
+    background: #e4f7eb;
+    color: #21864a;
+}
+
+.listo-header span {
+    background: #bce8ca;
+}
+
+/* TARJETAS */
+.pedido-card {
+    background: white;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pedido-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+.pedido-card h3 {
+    margin: 0 0 12px;
+    color: #222;
+}
+
+.pedido-card p {
+    margin: 8px 0;
+    color: #555;
+}
+
+.pedido-card h4 {
+    margin: 15px 0 8px;
+    color: #333;
+}
+
+.pedido-card ul {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+.pedido-card li {
+    margin-bottom: 6px;
+    color: #555;
+}
+
+/* BOTONES */
+.pedido-card button {
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 8px;
+    background: #222;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.pedido-card button:hover {
+    background: #444;
+}
+
+/* PEDIDO LISTO */
+.pedido-listo {
+    padding: 10px;
+    text-align: center;
+    background: #e4f7eb;
+    color: #21864a;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* SIN PEDIDOS */
+.sin-pedidos {
+    padding: 20px 10px;
+    text-align: center;
+    color: #999;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+    .cocina-columnas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .cocinero-container {
+        margin: 15px;
+        padding: 18px;
+    }
+
+    .cocina-columnas {
+        grid-template-columns: 1fr;
+    }
+}
