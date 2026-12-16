@@ -8,8 +8,10 @@ import usuarioRoutes from "./routes/UsuarioRoutes.js";
 import pedidoRoutes from "./routes/PedidoRoutes.js";
 import Mesa from "./models/Mesa.js";
 import mesaRoutes from "./routes/MesaRoutes.js";
+import dns from "node:dns";
 
-dotenv.config();
+dotenv.config({ override: true });
+dns.setServers(["8.8.8.8", "8.8.4.4"]);
 
 const allowedOrigins = (process.env.CLIENT_URLS || "http://localhost:5173")
     .split(",")
